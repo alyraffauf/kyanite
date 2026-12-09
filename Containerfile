@@ -12,7 +12,7 @@ ARG COMMON_IMAGE_SHA="sha256:a1fa1ab4801f089c4d07481268bb283fa24bcbb902266caf557
 
 # Base Image @ fedora-ostree-desktops/kinoite (upstream Fedora; ublue
 # customizations replicated in build/02-fedora-packages.sh)
-ARG BASE_IMAGE_SHA="sha256:dbd3ba41fed33f52674aa95356cb57d8450ca25c8e59a56e5b49e04c44cb91e9"
+ARG BASE_IMAGE_SHA="sha256:2e1e6623b3f3d1060a7b6f54d25c885dab1842981ec158b13b348be70d7d34e8"
 
 # Brew Image
 ARG BREW_IMAGE_SHA="sha256:24e334c634da33caac0b4e740780477195a1ef23651810edd89e3da3a519cd75"
