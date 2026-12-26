@@ -1,7 +1,7 @@
 export image_name := env("IMAGE_NAME", "kyanite")
 export image_flavor := env("IMAGE_FLAVOR", "main")
 export default_tag := env("DEFAULT_TAG", "stable")
-export bib_image := env("BIB_IMAGE", "quay.io/centos-bootc/bootc-image-builder:latest@sha256:f37d62fbfa007ef8f072610f9c7ddf6a06fa4d7a2991187cd943743b7e3e832e")
+export bib_image := env("BIB_IMAGE", "quay.io/centos-bootc/bootc-image-builder:latest@sha256:743a9130a423ef83efa5c7cbf4db87df00b4ac1a1c6af584a7fb18a6eddf44cd")
 export qemu_image := env("QEMU_IMAGE", "docker.io/qemux/qemu:latest@sha256:e7f6fda52503a546fd649670ba46e4bc23dc6dcef275bc3fac48877fbbc430df")
 
 # Construct the full image name with optional variant suffix
