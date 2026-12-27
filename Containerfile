@@ -15,7 +15,7 @@ ARG COMMON_IMAGE_SHA="sha256:a1fa1ab4801f089c4d07481268bb283fa24bcbb902266caf557
 ARG BASE_IMAGE_SHA="sha256:d8d6ebd5c64926064ec68f6b34d590cf9523d800bef6ecbeb9957079b2dbf9f9"
 
 # Brew Image
-ARG BREW_IMAGE_SHA="sha256:f125ff47eccf26582d808605a6ec432e9c26fd1a98f1f45658fcd29e683abd4b"
+ARG BREW_IMAGE_SHA="sha256:4f76d1863640cfadda2a9ac44a7617b44df2422f68e3c2309e6b212676307ff6"
 
 ###############################################################################
 # IMPORT STAGES
